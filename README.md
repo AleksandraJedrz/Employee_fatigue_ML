@@ -38,7 +38,7 @@ A core focus of this repository is **cost-sensitive threshold optimization**—t
 * **Actionable Strategy:** Pilot the **Random Forest model at a 0.33 decision threshold** to prioritize voluntary, confidential well-being check-ins and workload reviews for high-risk groups.
 
 
-## 🛠️ Tech Stack
+## Tech Stack
 * **Programming Language:** Python
 * **Data Analysis & Visualization:** `pandas`, `numpy`, `matplotlib`, `seaborn`
 * **Machine Learning:** `scikit-learn` (LogisticRegression, RandomForestClassifier, StratifiedKFold)
